@@ -158,7 +158,11 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // SMCPKG_SUPPORT>>>GrokBuild001
+            // isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            // SMCPKG_SUPPORT<<<GrokBuild001
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",

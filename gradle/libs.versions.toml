@@ -1,8 +1,12 @@
 [versions]
 # SMCPKG_SUPPORT>>>Cursor111
 # agp = "8.7.3"
-agp = "8.9.1"
 # SMCPKG_SUPPORT<<<Cursor111
+# SMCPKG_SUPPORT>>>GrokBuild005
+# agp = "8.9.1"
+# Kotlin 2.2 needs R8 8.10.21, which ships in AGP 8.10. Gradle 8.11.1 already matches.
+agp = "8.10.1"
+# SMCPKG_SUPPORT<<<GrokBuild005
 # SMCPKG_SUPPORT>>>Cursor114
 # kotlin = "2.0.21"
 kotlin = "2.2.21"
